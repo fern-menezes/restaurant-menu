@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pizza Planet</title>
+  <link rel="shortcut icon" href="./assets/logo.webp">
+  <link rel="stylesheet" href="./styles/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <img src="./assets/logo.webp" width="200px" alt="logo pizza planet">
+    <h1>Menu</h1>
+    <nav>
+      <ul>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#order-form">Fazer pedido</a></li>
+        <li><a href="#contact">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="menu">
+      <article>
+        <figure>
+          <img src="https://i.pinimg.com/736x/43/33/97/433397df8b31d0bf73ddc512ce25e984.jpg" alt="Pizza">
+        </figure>
+        <div>
+          <h3>Pizza da Terra</h3>
+          <p>Um clássico baiano com toque de coco e especiarias.</p>
+          <em>R$49,90</em>
+        </div>
+      </article>
+
+      <article>
+        <img src="https://i.pinimg.com/1200x/a8/f6/96/a8f69677c030858368cf99c6f4345b52.jpg" alt="Milkshake">
+        <div>
+          <h3>Milkshake Milkway</h3>
+          <p>Risotto cremoso com cogumelos frescos e queijo parmesão.</p>
+          <em>R$42,00</em>
+        </div>
+      </article>
+
+      <article>
+        <img src="https://i.pinimg.com/1200x/22/1b/45/221b459e90e370abc31462d848e9bd6a.jpg" alt="hambúrguer com fritas">
+        <div>
+          <h3>Hambúrguer & Onion Planet Rings</h3>
+          <p>Mousse de chocolate meio amargo com geleia de frutas vermelhas.</p>
+          <em>R$24,00</em>
+        </div>
+      </article>
+    </section>
+
+    <section id="order-form">
+      <h2>Fazer Pedido</h2>
+      <form>
+        <label for="pizza">Pizza da Terra (qtd)</label>
+        <input type="number" id="pizza" name="pizza" min="0" max="10>
+
+        <label for="milkshake"> Milkshake Milkway(qtd)</label>
+        <input type="number" id="milkshake" name="milkshake" min="0" max="10>
+
+        <label for="hamburger">Hambúrguer & Onion Planet Rings (qtd)</label>
+        <input type="number" id="hamburger" name="hamburger" min="0" max="10">
+
+        <fieldset>
+          <legend>Acompanhamentos</legend>
+          <input type="checkbox" id="salad" name="side" value="salad">
+          <label for="salad">Salada</label>
+          <input type="checkbox" id="bread" name="side" value="bread">
+          <label for="bread">Pão de Alho</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Bebida</legend>
+          <input type="radio" id="water" name="drink" value="water">
+          <label for="water">Água</label>
+          <input type="radio" id="juice" name="drink" value="juice">
+          <label for="juice">Suco</label>
+        </fieldset>
+
+        <label for="requests">Observações</label>
+        <textarea id="requests" name="requests" rows="4" placeholder="Alguma alergia ou pedido especial?"></textarea>
+
+        <input type="submit" value="Finalizar Pedido" class="btn">
+      </form>
+    </section>
+  </main>
+</body>
+</html>
